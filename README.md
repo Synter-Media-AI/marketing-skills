@@ -20,6 +20,7 @@ Then drop a skill into `~/.claude/skills/<name>/SKILL.md` and ask for the job by
 
 | Skill | What it does |
 | :--- | :--- |
+| [ad-reporting](./skills/ad-reporting/SKILL.md) | Weekly cross-platform spend, CPA and ROAS by campaign, live via the MCP, manual without it |
 | [weekly-report](./skills/weekly-report/SKILL.md) | Spend, clicks, conversions, CPA and ROAS by platform and campaign for a date range |
 | [budget-pacing-check](./skills/budget-pacing-check/SKILL.md) | Month-to-date pacing against plan, with the overspending campaigns named |
 | [wasted-spend-finder](./skills/wasted-spend-finder/SKILL.md) | Zero-conversion spend and weak keywords, with a pause list for approval |
